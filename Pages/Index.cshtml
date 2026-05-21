@@ -1,0 +1,16 @@
+@page
+@model CompanyEikTransfer.Pages.IndexModel
+
+<h1>Company EIK Transfer</h1>
+
+<form method="post" enctype="multipart/form-data">
+    <div>
+        <label>Old file (with UIC):</label>
+        <input type="file" name="OldFile" />
+    </div>
+    <div>
+        <label>New file (without UIC):</label>
+        <input type="file" name="NewFile" />
+    </div>
+    <button type="submit">Process</button>
+</form>
